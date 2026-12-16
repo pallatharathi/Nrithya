@@ -1,4 +1,4 @@
-# Nritya
+# Rasika
 
 A notebook for Bharatanatyam dancers. Customise a hardcover cover, open the book,
 search for a piece (for example a padam), read the lyrics line by line with
