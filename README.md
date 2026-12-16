@@ -10,11 +10,6 @@ There is nothing to install and nothing to build.
 ## Run it on your computer
 
 Double-click `index.html`. It opens in your browser.
-(The camera works best when the site is hosted on https, for example on Vercel.)
-
-## Host it
-
-See `HOSTING-GUIDE.md` for step-by-step instructions for GitHub and Vercel.
 
 ## What works when it is hosted outside Claude
 
